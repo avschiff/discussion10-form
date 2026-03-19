@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sample Form</title>
+  <link rel="stylesheet" href="css/style.css"/>
+
+</head>
+<body>
+<form action="https://formspree.io/f/xvzwlwyy" method="POST">        
+    <fieldset>
+            <legend>Crossword Sign-Up</legend>
+            <p>Personal Information</p>
+            <label for="username">Username:<span class="required">*</span></label>
+            <input type="text" id="username" name="username" required>
+
+            <label for="email">Email:<span class="required">*</span></label>
+            <input type="email" id="email" name="email" required>
+
+            <div class="theme">
+            <label for="theme">Choose a Theme:<span class="required">*</span></label>
+            <select id="theme" name="theme">
+                <option value="general">General</option>
+                <option value="sports">Sports</option>
+                <option value="internet">Internet Trends</option>
+                <option value="campus">Campus Life</option>
+            </select>
+
+            <p>Choose Difficulty Level:<span class="required">*</span></p>
+            <input type="radio" id="easy" name="difficulty" value="easy" required>
+            <label for="easy">Easy (3x3)</label>
+            <br>
+
+            <input type="radio" id="medium" name="difficulty" value="medium">
+            <label for="medium">Medium (5x5)</label>
+            <br>
+
+            <input type="radio" id="hard" name="difficulty" value="hard">
+            <label for="hard">Hard (7x7)</label>
+            <br>
+          
+            <p>Accessibility Needs:</p>
+            <input type="checkbox" id="contrast" name="accessibility_options" value="high_contrast">
+            <label for="contrast">High Contrast Mode</label>
+            <br>
+
+            <input type="checkbox" id="keyboard" name="accessibility_options" value="keyboard_only">
+            <label for="keyboard">Keyboard Navigation</label>
+            <br>
+
+            <input type="checkbox" id="screenreader" name="accessibility_options" value="screen_reader">
+            <label for="screenreader">Screen Reader</label>
+            <br>
+
+            <input type="submit" value="Submit">
+
+        </fieldset>
+    </form>
+</body>
+</html>
